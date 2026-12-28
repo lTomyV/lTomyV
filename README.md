@@ -2,7 +2,7 @@
 
 **Forward Deployed Engineer | Full-Stack, Integrations, Data & Infrastructure**
 
-Ingeniero en Sistemas de Información (graduación prevista en 2027; Analista en Sistemas 2025) con **5.5 años de experiencia** llevando problemas ambiguos de negocio a sistemas en producción. Combino **discovery con clientes, desarrollo full-stack/backend, integraciones (REST/OpenAPI, LDAPS, Fortinet) y operación en Linux/Docker** con bases sólidas de **algoritmos, estructuras de datos, POO y redes**.
+Ingeniero en Sistemas de Información (graduación prevista en 2027; Analista en Sistemas 2025) con **+5 años de experiencia** llevando problemas ambiguos de negocio a sistemas en producción. Combino **discovery con clientes, desarrollo full-stack/backend, integraciones (REST/OpenAPI, LDAPS, Fortinet) y operación en Linux/Docker** con bases sólidas de **algoritmos, estructuras de datos, POO y redes**.
 
 ### 🚀 Enfoque FDE
 
